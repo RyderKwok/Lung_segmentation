@@ -35,8 +35,8 @@ def insert_data(connection):
 
     # 插入图像表数据
     images = [
-        (1, 1, "2024-05-18 10:00:00", r"F:\WorkPlace\Python\Lung_segmentation\NLM-MontgomeryCXRSet\MontgomerySet\CXR_png\MCUCXR_0001_0.png", "CT Scan - John Doe"),
-        (2, 2, "2024-05-18 11:00:00", r"F:\WorkPlace\Python\Lung_segmentation\NLM-MontgomeryCXRSet\MontgomerySet\CXR_png\MCUCXR_0002_0.png", "CT Scan - Jane Smith")
+        (1, 1, "2024-05-18 10:00:00", r"F:\WorkPlace\Python\Lung_segmentation\data\CXR_png\MCUCXR_0001_0.png", "CT Scan - John Doe"),
+        (2, 2, "2024-05-18 11:00:00", r"F:\WorkPlace\Python\Lung_segmentation\data\CXR_png\MCUCXR_0002_0.png", "CT Scan - Jane Smith")
     ]
     cursor.executemany("INSERT INTO Image (ImageID, PatientID, UploadTime, ImagePath, Description) VALUES (%s, %s, %s, "
                        "%s, %s)",
